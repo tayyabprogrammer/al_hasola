@@ -1,0 +1,41 @@
+/* ✅ Sab se pehle @import - yeh zaroori hai */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+/* ✅ Phir Tailwind imports */
+@import "tailwindcss";
+
+/* ✅ Phir custom theme */
+@theme {
+  --color-navy: #0a1628;
+  --color-navy-mid: #162240;
+  --color-gold: #c9a84c;
+  --color-gold-light: #e8c96a;
+  --color-cream: #faf8f4;
+}
+
+/* ✅ Phir custom utilities */
+@layer utilities {
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease both;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* ✅ Sab se last mein base styles */
+body {
+  font-family: 'DM Sans', sans-serif;
+}
